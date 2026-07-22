@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "total_target": 81,
+  "allocation": [
+    { "volume": 1, "name": "圣誓岛", "quota": 10 },
+    { "volume": 2, "name": "七日大陆", "quota": 10 },
+    { "volume": 3, "name": "漠土", "quota": 10 },
+    { "volume": 4, "name": "奥罗拉", "quota": 10 },
+    { "volume": 5, "name": "万相", "quota": 10 },
+    { "volume": 6, "name": "岚海", "quota": 10 },
+    { "volume": 7, "name": "震旦上", "quota": 5 },
+    { "volume": 8, "name": "瀚庭", "quota": 10 },
+    { "volume": 9, "name": "震旦下", "quota": 5 },
+    { "volume": 10, "name": "最终卷全成就奖励", "quota": 1 }
+  ],
+  "entries": [],
+  "design_status": "quota-locked-details-open",
+  "conflict_ref": "CNF-004"
+}

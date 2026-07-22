@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "chronology_status": "volume-order-locked-internal-dates-open",
+  "volumes": [
+    { "volume": 1, "name": "圣誓岛", "precedes": 2 },
+    { "volume": 2, "name": "七日大陆", "precedes": 3 },
+    { "volume": 3, "name": "漠土", "precedes": 4 },
+    { "volume": 4, "name": "奥罗拉", "precedes": 5 },
+    { "volume": 5, "name": "万相", "precedes": 6 },
+    { "volume": 6, "name": "岚海", "precedes": 7 },
+    { "volume": 7, "name": "震旦上", "precedes": 8 },
+    { "volume": 8, "name": "瀚庭秘境", "precedes": 9 },
+    { "volume": 9, "name": "震旦下", "precedes": 10 },
+    { "volume": 10, "name": "最终卷", "precedes": null }
+  ],
+  "events": []
+}

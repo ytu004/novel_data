@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "conflicts": [
+    {
+      "id": "CNF-001",
+      "status": "open",
+      "severity": "blocking",
+      "subject": "卷 1 章节数",
+      "description": "同一份卷 1 细纲开头写 87 章，紧接着的‘最终版’节奏写 130 章；体量设计仍为 87 章，且文件后半部保留 81—87 章收束结构。",
+      "sources": [
+        "大纲/卷1细纲.md:7",
+        "大纲/卷1细纲.md:11",
+        "大纲/卷1细纲.md:426",
+        "大纲/体量设计.md:19"
+      ],
+      "options": [
+        "采用 87 章，并把 130 章方案压缩/归档",
+        "采用 130 章，并重算全书章节数、卷 1 后续细纲与节奏配额",
+        "先把 1—8 章作为共同区间，完成试写后再裁决"
+      ],
+      "scope": {
+        "volume": 1,
+        "from_chapter": 9
+      },
+      "owner": "author"
+    },
+    {
+      "id": "CNF-002",
+      "status": "open",
+      "severity": "blocking",
+      "subject": "卷 1 字数",
+      "description": "卷 1 基本信息和全书体量设计为 35 万字，但卷 1 ‘最终版’节奏为 58 万字；这会改变总字数、章节均长和其他卷占比。",
+      "sources": [
+        "大纲/卷1细纲.md:6",
+        "大纲/卷1细纲.md:11",
+        "大纲/体量设计.md:19"
+      ],
+      "options": [
+        "采用 35 万字",
+        "采用 58 万字并重算全书体量",
+        "设定弹性区间，在卷 1 前 20 章数据出来后锁定"
+      ],
+      "scope": {
+        "volume": 1,
+        "from_chapter": 9
+      },
+      "owner": "author"
+    },
+    {
+      "id": "CNF-003",
+      "status": "open",
+      "severity": "blocking",
+      "subject": "正文叙事视角与距离",
+      "description": "现有章纲包含不同角色的内心信息，但尚未决定正文采用单一第三人称限知、可控多视角或其他方案，也未锁定玩家术语密度。",
+      "sources": [
+        "大纲/卷1细纲.md:41",
+        "创作系统/文风宪法.md"
+      ],
+      "options": [
+        "第三人称限知，每章只跟随一个视角人物",
+        "第三人称限知，允许在明确分场后切换视角",
+        "其他由作者指定的叙事方案"
+      ],
+      "scope": {
+        "volume": 1,
+        "from_chapter": 1
+      },
+      "owner": "author"
+    },
+    {
+      "id": "CNF-004",
+      "status": "open",
+      "severity": "warning",
+      "subject": "81 个成就明细",
+      "description": "卷级配额已经确定，但 80 个地区成就的名称、触发条件、失败条件与回收章节尚未完整设计。",
+      "sources": [
+        "世界观/核心规则.md:124",
+        "大纲/十卷结构.md:9",
+        "大纲/体量设计.md:46"
+      ],
+      "options": [
+        "逐卷设计并在进入该卷前锁定",
+        "先锁定跨卷关键成就，再滚动设计支线成就"
+      ],
+      "scope": {
+        "volume": 1,
+        "from_chapter": 1
+      },
+      "owner": "author"
+    },
+    {
+      "id": "CNF-005",
+      "status": "open",
+      "severity": "warning",
+      "subject": "全书章节数表尾算术",
+      "description": "体量设计中十卷章节数逐项相加为 904，但表尾写为 906。该误差不影响 900—950 章的区间目标。",
+      "sources": [
+        "大纲/体量设计.md:15",
+        "大纲/体量设计.md:28"
+      ],
+      "options": [
+        "把表尾合计修正为 904",
+        "在某卷补 2 章后维持 906"
+      ],
+      "scope": {
+        "volume": 1,
+        "from_chapter": 1
+      },
+      "owner": "author"
+    }
+  ]
+}

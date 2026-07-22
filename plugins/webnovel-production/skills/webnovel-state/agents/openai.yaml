@@ -1,0 +1,4 @@
+interface:
+  display_name: "设定与状态管理"
+  short_description: "维护世界设定、角色状态、伏笔台账、章节状态与项目唯一事实源"
+  default_prompt: "Use $webnovel-state to update project canon and record the decision safely."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "连续性审计"
+  short_description: "核查长篇中的角色、时间线、知识边界、伏笔、成就与全部硬数值"
+  default_prompt: "Use $webnovel-continuity to audit this chapter before it becomes canon."

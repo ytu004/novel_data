@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "global_constraints": {
+    "planned_volume_count": 10,
+    "planned_total_words_range_wan": [
+      350,
+      400
+    ],
+    "planned_total_chapters_range": [
+      900,
+      950
+    ],
+    "default_chapter_target_characters": 4000,
+    "world_level_cap": 90,
+    "ordinary_player_expected_max_level_range": [
+      60,
+      70
+    ],
+    "achievement_total": 81,
+    "regional_achievement_total": 80,
+    "completion_reward_count": 1
+  },
+  "power_exceptions": [
+    {
+      "entity": "普雷尔",
+      "rule": "BOSS 数值超过 90，但仍受世界底层规则与能力边界约束",
+      "source": "世界观/力量体系.md:114"
+    },
+    {
+      "entity": "熵之帝皇",
+      "rule": "计划为 LV 100 的超概念级终局存在，属于世界上限之外的显式例外",
+      "source": "大纲/卷详细设计/卷10-最终卷.md:29"
+    }
+  ],
+  "volume_budget_baseline": [
+    {
+      "volume": 1,
+      "name": "圣誓岛",
+      "words_wan": 35,
+      "chapters": 87,
+      "status": "conflicted",
+      "conflict_refs": [
+        "CNF-001",
+        "CNF-002"
+      ]
+    },
+    {
+      "volume": 2,
+      "name": "七日大陆",
+      "words_wan": 38,
+      "chapters": 95,
+      "status": "planned"
+    },
+    {
+      "volume": 3,
+      "name": "漠土",
+      "words_wan": 35,
+      "chapters": 87,
+      "status": "planned"
+    },
+    {
+      "volume": 4,
+      "name": "奥罗拉",
+      "words_wan": 35,
+      "chapters": 87,
+      "status": "planned"
+    },
+    {
+      "volume": 5,
+      "name": "万相",
+      "words_wan": 35,
+      "chapters": 87,
+      "status": "planned"
+    },
+    {
+      "volume": 6,
+      "name": "岚海",
+      "words_wan": 35,
+      "chapters": 87,
+      "status": "planned"
+    },
+    {
+      "volume": 7,
+      "name": "震旦上",
+      "words_wan": 35,
+      "chapters": 87,
+      "status": "planned"
+    },
+    {
+      "volume": 8,
+      "name": "瀚庭",
+      "words_wan": 40,
+      "chapters": 100,
+      "status": "planned"
+    },
+    {
+      "volume": 9,
+      "name": "震旦下",
+      "words_wan": 35,
+      "chapters": 87,
+      "status": "planned"
+    },
+    {
+      "volume": 10,
+      "name": "最终卷",
+      "words_wan": 40,
+      "chapters": 100,
+      "status": "planned"
+    }
+  ],
+  "baseline_total": {
+    "words_wan": 363,
+    "chapters": 904,
+    "source": "按大纲/体量设计.md 各卷逐项求和；原表尾误写为 906，见 CNF-005"
+  }
+}

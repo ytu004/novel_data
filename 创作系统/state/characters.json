@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "as_of": {
+    "volume": 1,
+    "chapter": 0,
+    "state": "pre-canon"
+  },
+  "characters": [
+    {
+      "id": "CHAR-PRL-001",
+      "name": "普雷尔",
+      "aliases": [
+        "Player",
+        "隐藏 BOSS",
+        "至高机神"
+      ],
+      "narrative_status": "core-setting",
+      "life_status": "alive-planned",
+      "location": "圣誓岛地下遗迹（开篇计划）",
+      "core_voice": "概率式乐观；日常玩家吐槽；关键时刻收敛",
+      "knowledge_boundary": "知道一周目游戏剧情与机制，不知道远古历史、造物引擎完整意图和被重生改变后的全部走向",
+      "source": "角色/普雷尔.md"
+    },
+    {
+      "id": "CHAR-RYN-001",
+      "name": "蕾娜·星火",
+      "aliases": [
+        "Reyna Xinghuo",
+        "农奴少女",
+        "星火形态驾驶员"
+      ],
+      "narrative_status": "volume-1-core-setting",
+      "life_status": "alive-planned",
+      "location": "圣誓岛农奴村庄（初登场计划）",
+      "core_voice": "直接、义气、敢担事；乡土口语但不滑稽",
+      "knowledge_boundary": "不识字，擅长识人；开篇不知道二周目、玩家和自身前世命运",
+      "source": "角色/蕾娜·星火.md"
+    },
+    {
+      "id": "CHAR-ELN-001",
+      "name": "艾琳·寒铁",
+      "aliases": [
+        "艾琳",
+        "寒铁家族继承人"
+      ],
+      "narrative_status": "volume-1-planned",
+      "life_status": "alive-planned",
+      "location": "圣誓岛地下遗迹附近（开篇计划）",
+      "core_voice": "待建立正式角色档案",
+      "knowledge_boundary": "只知道普雷尔在遗迹中展现的力量，不应自动知道其玩家或游戏之灵身份",
+      "source": "大纲/卷1细纲.md:139"
+    }
+  ]
+}

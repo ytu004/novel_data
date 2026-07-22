@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "project": {
+    "id": "NOVEL-ZSZ-001",
+    "working_title": "这个数值合理吗",
+    "language": "zh-CN",
+    "target_form": "long-form serialized webnovel"
+  },
+  "current": {
+    "phase": "preproduction",
+    "volume": 1,
+    "next_chapter": 1,
+    "last_canon_chapter": 0,
+    "last_accepted_chapter": 0,
+    "canon_manuscript_count": 0
+  },
+  "workflow": {
+    "required_status_order": [
+      "idea",
+      "planned",
+      "approved",
+      "draft",
+      "audited",
+      "accepted",
+      "canon"
+    ],
+    "human_acceptance_required": true,
+    "context_pack_required": true
+  },
+  "source_files": {
+    "project_rules": "AGENTS.md",
+    "decision_log": "创作系统/裁决记录.md",
+    "style_constitution": "创作系统/文风宪法.md",
+    "core_world": "世界观/核心规则.md",
+    "power_system": "世界观/力量体系.md",
+    "global_outline": "大纲/十卷结构.md",
+    "volume_budget": "大纲/体量设计.md"
+  },
+  "open_blocking_conflicts": [
+    "CNF-001",
+    "CNF-002",
+    "CNF-003"
+  ],
+  "updated_at": "2026-07-22",
+  "updated_by_decision": "DEC-20260722-001"
+}

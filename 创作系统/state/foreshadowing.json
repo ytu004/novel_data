@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "hooks": [
+    {
+      "id": "HOOK-001",
+      "type": "identity-mystery",
+      "summary": "普雷尔自认穿越玩家，真实身份是玩家集体意识升华出的游戏之灵切片。",
+      "status": "planned-not-planted",
+      "plant_window": "卷 1",
+      "payoff_window": "待设计",
+      "visibility": "reader-mystery",
+      "source": "角色/普雷尔.md:1596"
+    },
+    {
+      "id": "HOOK-002",
+      "type": "world-mystery",
+      "summary": "造物引擎连接现实、招募玩家的完整意图与自我意识程度。",
+      "status": "planned-not-planted",
+      "plant_window": "卷 1—2",
+      "payoff_window": "最终卷前",
+      "visibility": "reader-mystery",
+      "source": "世界观/核心规则.md:146"
+    },
+    {
+      "id": "HOOK-003",
+      "type": "endgame-threat",
+      "summary": "现实瀚庭极北的熵之王与 LV 100 熵之帝皇。",
+      "status": "planned-not-planted",
+      "plant_window": "待设计",
+      "payoff_window": "卷 10",
+      "visibility": "long-horizon-promise",
+      "source": "大纲/卷详细设计/卷10-最终卷.md"
+    },
+    {
+      "id": "HOOK-004",
+      "type": "volume-1-character",
+      "summary": "卷 1 第二个前世反派及其救赎线。",
+      "status": "planned-not-planted",
+      "plant_window": "卷 1",
+      "payoff_window": "卷 1",
+      "visibility": "internal-plan",
+      "source": "大纲/卷1细纲.md:27"
+    }
+  ]
+}

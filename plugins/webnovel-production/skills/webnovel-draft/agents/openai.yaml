@@ -1,0 +1,4 @@
+interface:
+  display_name: "章节写作"
+  short_description: "依据批准章纲和有边界上下文包创作稳定连贯的中文网文章节正文"
+  default_prompt: "Use $webnovel-draft to draft the next chapter from its approved brief."
