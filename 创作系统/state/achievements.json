@@ -13,7 +13,118 @@
     { "volume": 9, "name": "震旦下", "quota": 5 },
     { "volume": 10, "name": "最终卷全成就奖励", "quota": 1 }
   ],
-  "entries": [],
-  "design_status": "quota-locked-details-open",
-  "conflict_ref": "CNF-004"
+  "entries": [
+    {
+      "id": "ACH-V01-01",
+      "volume": 1,
+      "name": "星火初燃",
+      "category": "支线·蕾娜",
+      "status": "locked-planned",
+      "trigger": "阻止蕾娜流亡成叛军，确立商业破局志向，并在温港恶魔战中初次完成星火形态共鸣合体",
+      "fail_condition": "蕾娜死亡，或彻底滑向纯粹复仇暴力路线拒绝契约合作",
+      "target_chapters": "3-45",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "ACH-V01-02",
+      "volume": 1,
+      "name": "寒铁新刃",
+      "category": "支线·艾琳",
+      "status": "locked-planned",
+      "trigger": "协助艾琳在不血洗同族的前提下，以现代股权与商业重组解决寒铁家族继承僵局",
+      "fail_condition": "艾琳死亡、被逐出继承序列，或寒铁家族因内斗彻底覆灭",
+      "target_chapters": "5-125",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "ACH-V01-03",
+      "volume": 1,
+      "name": "温港灯火",
+      "category": "主线·北段",
+      "status": "locked-planned",
+      "trigger": "收编救活温港破产孤儿院群，建立首批自由学徒工坊，并在恶魔战中守住全部孤儿院",
+      "fail_condition": "核心孤儿院被毁、孩童大规模遇难或被贵族重新奴役",
+      "target_chapters": "9-45",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "ACH-V01-04",
+      "volume": 1,
+      "name": "无尽的夜与火",
+      "category": "探索·暗影",
+      "status": "locked-planned",
+      "trigger": "叩开爱尔兰暗影之地入口，在不打破生死隔离底线前提下建成暗影永动机能源枢纽",
+      "fail_condition": "暗影边界崩塌引发亡灵外泄，或能源回路永久损毁",
+      "target_chapters": "55-75",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "ACH-V01-05",
+      "volume": 1,
+      "name": "先贤的剑鸣",
+      "category": "探索·死者国度",
+      "status": "locked-planned",
+      "trigger": "在死者国度正面迎战并折服历代骑士典范英灵，以尊严赢得旧时代先贤对新秩序的认可",
+      "fail_condition": "以碾压羞辱强毁英灵核心，导致骑士精神传承彻底断裂",
+      "target_chapters": "76-95",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "ACH-V01-06",
+      "volume": 1,
+      "name": "破笼的契约",
+      "category": "主线·中段",
+      "status": "locked-planned",
+      "trigger": "落地商业契约法与信用票据，引入民间娱乐产业打破禁欲死锁，令自由商民成为不可逆的独立阶层",
+      "fail_condition": "新商业联盟被旧领主联合剿灭或退化为垄断新贵族",
+      "target_chapters": "46-95",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "ACH-V01-07",
+      "volume": 1,
+      "name": "无名者的归途",
+      "category": "支线·第二反派",
+      "status": "locked-planned",
+      "trigger": "发现并救赎卷 1 第二个前世可惜反派（灰鸦），使其转型为新商业信用总账房支柱",
+      "fail_condition": "目标人物按一周目轨迹黑化酿成温港灾难并被讨伐身死",
+      "target_chapters": "24-88",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "ACH-V01-08",
+      "volume": 1,
+      "name": "死线零点一秒",
+      "category": "支线·露璐",
+      "status": "locked-planned",
+      "trigger": "在首都旧誓约反噬引发的露璐兵解危机中，于魂散前最后刹那截断兵解进程并拉回完整灵魂",
+      "fail_condition": "露璐彻底兵解魂散（世界铁律：死透不可复活，本成就永久关闭）",
+      "target_chapters": "96-116",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "ACH-V01-09",
+      "volume": 1,
+      "name": "王冠与天平",
+      "category": "主线·南段",
+      "status": "locked-planned",
+      "trigger": "不靠武力弑王，促使骑士王与圆桌骑士团自我觉醒并主动改制为契约守护机构",
+      "fail_condition": "普雷尔武力强杀骑士王导致圣誓岛陷入长期内战",
+      "target_chapters": "96-120",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "ACH-V01-10",
+      "volume": 1,
+      "name": "新航路的白帆",
+      "category": "主线·收束",
+      "status": "locked-planned",
+      "trigger": "圣誓岛商业宪章正式签署生效，首批新商船队驶向七日大陆输出商业革命火种",
+      "fail_condition": "圣誓岛封锁海港陷入孤岛内循环",
+      "target_chapters": "121-130",
+      "source": "大纲/卷1细纲.md"
+    }
+  ],
+  "design_status": "volume-1-locked-rolling-v2-to-v10",
+  "decision_ref": "DEC-20261219-004"
 }

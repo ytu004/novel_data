@@ -3,7 +3,7 @@
   "conflicts": [
     {
       "id": "CNF-001",
-      "status": "open",
+      "status": "resolved",
       "severity": "blocking",
       "subject": "卷 1 章节数",
       "description": "同一份卷 1 细纲开头写 87 章，紧接着的‘最终版’节奏写 130 章；体量设计仍为 87 章，且文件后半部保留 81—87 章收束结构。",
@@ -22,11 +22,13 @@
         "volume": 1,
         "from_chapter": 9
       },
-      "owner": "author"
+      "owner": "author",
+      "resolved_by": "DEC-20261219-002",
+      "resolved_at": "2026-12-19"
     },
     {
       "id": "CNF-002",
-      "status": "open",
+      "status": "resolved",
       "severity": "blocking",
       "subject": "卷 1 字数",
       "description": "卷 1 基本信息和全书体量设计为 35 万字，但卷 1 ‘最终版’节奏为 58 万字；这会改变总字数、章节均长和其他卷占比。",
@@ -44,11 +46,13 @@
         "volume": 1,
         "from_chapter": 9
       },
-      "owner": "author"
+      "owner": "author",
+      "resolved_by": "DEC-20261219-002",
+      "resolved_at": "2026-12-19"
     },
     {
       "id": "CNF-003",
-      "status": "open",
+      "status": "resolved",
       "severity": "blocking",
       "subject": "正文叙事视角与距离",
       "description": "现有章纲包含不同角色的内心信息，但尚未决定正文采用单一第三人称限知、可控多视角或其他方案，也未锁定玩家术语密度。",
@@ -65,11 +69,13 @@
         "volume": 1,
         "from_chapter": 1
       },
-      "owner": "author"
+      "owner": "author",
+      "resolved_by": "DEC-20261219-003",
+      "resolved_at": "2026-12-19"
     },
     {
       "id": "CNF-004",
-      "status": "open",
+      "status": "resolved",
       "severity": "warning",
       "subject": "81 个成就明细",
       "description": "卷级配额已经确定，但 80 个地区成就的名称、触发条件、失败条件与回收章节尚未完整设计。",
@@ -86,11 +92,13 @@
         "volume": 1,
         "from_chapter": 1
       },
-      "owner": "author"
+      "owner": "author",
+      "resolved_by": "DEC-20261219-004",
+      "resolved_at": "2026-12-19"
     },
     {
       "id": "CNF-005",
-      "status": "open",
+      "status": "resolved",
       "severity": "warning",
       "subject": "全书章节数表尾算术",
       "description": "体量设计中十卷章节数逐项相加为 904，但表尾写为 906。该误差不影响 900—950 章的区间目标。",
@@ -106,7 +114,9 @@
         "volume": 1,
         "from_chapter": 1
       },
-      "owner": "author"
+      "owner": "author",
+      "resolved_by": "DEC-20261219-002",
+      "resolved_at": "2026-12-19"
     }
   ]
 }

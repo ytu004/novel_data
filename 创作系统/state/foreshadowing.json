@@ -34,12 +34,12 @@
     {
       "id": "HOOK-004",
       "type": "volume-1-character",
-      "summary": "卷 1 第二个前世反派及其救赎线。",
+      "summary": "卷 1 第二个前世可惜反派（暂代号“灰鸦”，教会除名炼金账房）的截胡收编与救赎线，对应 ACH-V01-07。",
       "status": "planned-not-planted",
-      "plant_window": "卷 1",
-      "payoff_window": "卷 1",
+      "plant_window": "卷 1 第 24—30 章",
+      "payoff_window": "卷 1 第 70—88 章",
       "visibility": "internal-plan",
-      "source": "大纲/卷1细纲.md:27"
+      "source": "大纲/卷1细纲.md"
     }
   ]
 }

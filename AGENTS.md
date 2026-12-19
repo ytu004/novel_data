@@ -14,36 +14,51 @@
 2. 已接受为 canon 的正文与 `创作系统/state/` 中同步完成的章节后状态。
 3. `世界观/`、`角色/` 中的正式设定档案。
 4. 标为 approved 的全书、卷、阶段和章节规划；层级越高只约束目标，越低只约束实现。
-5. draft/experiment 正文与未批准章纲。
+5. draft/sandbox 正文与未批准章纲。
 6. 讨论笔记、备选方案、参考原型和带“待设计/建议/可能”的内容。
 
 低优先级文件不得静默覆盖高优先级事实。无法裁决时在 `创作系统/state/conflicts.json` 新增 `CNF-*`，清楚写出选项、影响范围和阻断章节。
 
-## 五个项目技能
+## 原生插件能力（Webnovel Studio v2）
 
-- `$webnovel-plan`：全书、卷、阶段、章纲、钩子、伏笔和成就安排。
-- `$webnovel-draft`：从批准章纲与上下文包写章节正文。
-- `$webnovel-continuity`：查时间、空间、知识边界、角色、能力、数值、伏笔与版本状态。
-- `$webnovel-edit`：在不改事实的前提下稳定声线、节奏并去除通用 AI 文风。
-- `$webnovel-state`：记录裁决、同步台账、封版章节和处理 retcon。
+本项目已全面升级至 Antigravity 原生项目插件 `.agents/plugins/webnovel-studio/`：
 
-广义请求也必须按职责拆分，不能让同一次“灵感写作”同时完成设定裁决、正文创作和自我验收。
+- **六个职责技能**（自动按需披露）：
+  - `webnovel-plan`：全书、卷、阶段、章纲、钩子、伏笔和成就安排。
+  - `webnovel-draft`：从批准章纲与实时简报写正式章节正文。
+  - `webnovel-sandbox`：在 `草稿/实验/` 运行零阻断试写与 A/B 风格/视角对照实验。
+  - `webnovel-continuity`：驱动隔离多视角盲审工作流与确定性门禁审计。
+  - `webnovel-edit`：量化体检后在不改事实前提下做叙事节奏、角色声线与结构级降 AI 味精修。
+  - `webnovel-state`：通过原子工具记录裁决、抽取状态提案、封版章节与处理 Retcon。
+- **本地 MCP 引擎（`webnovel-studio_engine`）与 CLI（`tools/novel.py`）**：
+  - 查设定与台账优先调用 `novel_briefing`、`novel_search`、`novel_read_section`、`novel_query_state`，不再盲目把数万字设定整篇塞入上下文。
+  - 变更裁决与 JSON 台账优先调用 `novel_record_decision`、`novel_upsert_state`、`novel_accept_chapter`，避免手改 JSON 导致结构或索引漂移。
+- **多 Agent 编排工作流（`workflows/`）**：
+  - 写手不得在同一个上下文里自审放水；正式章节审计通过 `run_workflow` 运行 `blind_review.py`（考据审计员 + 毒舌文风编辑 + 连载读者体验官并行盲审）。
+  - 封版前通过 `extract_state_diff.py` 自动抽取增量状态变更提案，由作者审核确认后一键入账。
+- **生命周期 Hooks 护栏（`hooks.json`）**：
+  - 自动守护已封版 `canon` 正文、拦截删除历史 `DEC-*` 裁决、阻断非法 JSON 写入，并在修改状态/正文后静默提供轻量校验与字数套话快报。
 
-## 章节生产流水线
+## 双轨章节生产流水线
 
-章节状态只能按以下方向前进：
+### 轨 A：探索试写轨（Sandbox，零阻断）
+- 存放于 `草稿/实验/`，标记 `track: sandbox`、`canon: false`。
+- 允许在未决冲突锁定前测试视角、声线、开篇抓力或运行 `ab_sandbox.py` 并行 A/B 对比；绝不回写任何正式台账，也不能直接改名冒充 canon。
+
+### 轨 B：正式连载轨（Canon，严格门禁）
+章节状态只能单向前进：
 
 `idea → planned → approved → draft → audited → accepted → canon`
 
 标准顺序：
 
-1. 用 `$webnovel-plan` 产出章纲，并由作者批准。
-2. 运行 `tools/novel.ps1 context -Volume N -Chapter N`，只装载该章需要的上下文。
-3. 用 `$webnovel-draft` 写 draft。
-4. 用 `$webnovel-continuity` 审计并修复 P0/P1。
-5. 用 `$webnovel-edit` 做最小事实改动的精修。
-6. 再次运行连续性审计和 `tools/novel.ps1 gate -Volume N -Chapter N`。
-7. 作者接受后，用 `$webnovel-state` 回写回顾与所有台账，最后才能标记 canon。
+1. 用 `webnovel-plan` 产出章纲（`章纲/卷NN/第NNNN章.md`），由作者批准。
+2. 调用 `novel_briefing`（或 `python tools/novel.py briefing -v N -c M`）获取实时动态简报，并按需切片读取相关原始档案。
+3. 用 `webnovel-draft` 写入 `正文/卷NN/第NNNN章.md`（`status: draft`）。
+4. 用 `webnovel-continuity` 运行三视角隔离并行盲审工作流 `blind_review.py`，修复 P0/P1。
+5. 用 `webnovel-edit` 结合 `novel_analyze_prose` 做最小事实改动的声线与结构精修。
+6. 再次运行 `novel_gate`（或 `python tools/novel.py gate -v N -c M`）确认通过门禁。
+7. 作者明确接受后，用 `webnovel-state` 运行 `extract_state_diff.py` 抽取状态增量提案，经作者确认后通过 `novel_accept_chapter` 原子封版为 canon 并自动派生速查索引。
 
 禁止跳过章纲批准直接把试写文本写成 canon。禁止先改状态、后补正文。
 
@@ -59,7 +74,7 @@
 ## 改动纪律
 
 - 未被要求修订时，保留现有世界观、角色和大纲原文；诊断与修复分开。
-- canon 变更必须同时更新裁决、原始事实源、对应 JSON 台账和速查索引。
+- canon 变更必须通过原子工具同时更新裁决、对应 JSON 台账与自动派生索引，并同步原始事实源。
 - 不删除旧裁决；用新 `DEC-*` 的 `supersedes` 关系保留历史。
-- 每次结构或状态改动后运行 `tools/novel.ps1 validate`。
-- 正文文件使用 `正文/卷NN/第NNNN章.md`，章纲使用 `章纲/卷NN/第NNNN章.md`。
+- 每次结构或状态改动后运行 `novel_validate`（或 `python tools/novel.py validate`）。
+- 正文文件使用 `正文/卷NN/第NNNN章.md`，章纲使用 `章纲/卷NN/第NNNN章.md`，试写实验稿使用 `草稿/实验/`。

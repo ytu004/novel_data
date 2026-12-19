@@ -36,13 +36,10 @@
     {
       "volume": 1,
       "name": "圣誓岛",
-      "words_wan": 35,
-      "chapters": 87,
-      "status": "conflicted",
-      "conflict_refs": [
-        "CNF-001",
-        "CNF-002"
-      ]
+      "words_wan": 52,
+      "chapters": 130,
+      "status": "locked",
+      "decision_ref": "DEC-20261219-002"
     },
     {
       "volume": 2,
@@ -109,8 +106,8 @@
     }
   ],
   "baseline_total": {
-    "words_wan": 363,
-    "chapters": 904,
-    "source": "按大纲/体量设计.md 各卷逐项求和；原表尾误写为 906，见 CNF-005"
+    "words_wan": 380,
+    "chapters": 947,
+    "source": "按 DEC-20261219-002 与 大纲/体量设计.md 十卷逐项精确求和（52+38+35*6+40*2=380 万字；130+95+87*6+100*2=947 章）"
   }
 }

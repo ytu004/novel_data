@@ -1,4 +1,0 @@
-interface:
-  display_name: "长篇规划"
-  short_description: "为百万字长篇设计卷章节奏、读者承诺、伏笔种植和回收窗口"
-  default_prompt: "Use $webnovel-plan to plan the next webnovel chapter against the current canon."

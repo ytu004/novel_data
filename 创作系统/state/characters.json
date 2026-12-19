@@ -17,8 +17,8 @@
       "narrative_status": "core-setting",
       "life_status": "alive-planned",
       "location": "圣誓岛地下遗迹（开篇计划）",
-      "core_voice": "概率式乐观；日常玩家吐槽；关键时刻收敛",
-      "knowledge_boundary": "知道一周目游戏剧情与机制，不知道远古历史、造物引擎完整意图和被重生改变后的全部走向",
+      "core_voice": "概率式乐观；日常中低密度玩家吐槽；关键悲剧处彻底收敛",
+      "knowledge_boundary": "知道一周目游戏剧情与机制，不知道远古历史、造物引擎完整意图、自身游戏之灵真相及重生改变后的全部新分支",
       "source": "角色/普雷尔.md"
     },
     {
@@ -32,8 +32,8 @@
       "narrative_status": "volume-1-core-setting",
       "life_status": "alive-planned",
       "location": "圣誓岛农奴村庄（初登场计划）",
-      "core_voice": "直接、义气、敢担事；乡土口语但不滑稽",
-      "knowledge_boundary": "不识字，擅长识人；开篇不知道二周目、玩家和自身前世命运",
+      "core_voice": "直接、义气、敢担事；自然乡土口语但不脸谱堆砌“俺”",
+      "knowledge_boundary": "不识字，擅长识人；开篇不知道二周目、玩家、自身前世叛军结局与 EX 身份",
       "source": "角色/蕾娜·星火.md"
     },
     {
@@ -45,10 +45,51 @@
       ],
       "narrative_status": "volume-1-planned",
       "life_status": "alive-planned",
-      "location": "圣誓岛地下遗迹附近（开篇计划）",
-      "core_voice": "待建立正式角色档案",
-      "knowledge_boundary": "只知道普雷尔在遗迹中展现的力量，不应自动知道其玩家或游戏之灵身份",
-      "source": "大纲/卷1细纲.md:139"
+      "location": "圣誓岛北郊地下遗迹（第 1 章探索小队）",
+      "core_voice": "克制体面、重律法与家族荣誉、务实；正式角色档案待建立",
+      "knowledge_boundary": "第 1 章起知道普雷尔在遗迹中展现的压倒性力量，不自动知道玩家、二周目或游戏之灵真相",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "CHAR-GRY-001",
+      "name": "灰鸦（暂代号）",
+      "aliases": [
+        "卷1第二个前世反派",
+        "炼金账房"
+      ],
+      "narrative_status": "volume-1-planned",
+      "life_status": "alive-planned",
+      "location": "温港教会医院地下账房（大事件 1 计划）",
+      "core_voice": "厌世毒舌、对数字极度敏感；正式角色档案待建立",
+      "knowledge_boundary": "熟悉温港税制、黑市账目与教会财政缺口，不知道二周目与玩家身份",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "CHAR-LUL-001",
+      "name": "露璐（暂定名）",
+      "aliases": [
+        "圆桌誓约代行者"
+      ],
+      "narrative_status": "volume-1-planned",
+      "life_status": "alive-planned",
+      "location": "首都圣誓城（大事件 3 计划）",
+      "core_voice": "温柔而骨子里死守骑士五德底线；正式角色档案待建立",
+      "knowledge_boundary": "知晓湖中旧誓约与圆桌运行规则，不知道二周目与一周目自身兵解结局",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "CHAR-KNG-001",
+      "name": "圣誓骑士王",
+      "aliases": [
+        "骑士王",
+        "过时伟人"
+      ],
+      "narrative_status": "volume-1-planned",
+      "life_status": "alive-planned",
+      "location": "首都圣誓城（大事件 3 计划）",
+      "core_voice": "沉稳威严、克己恪守五德、不轻视对手；正式角色档案待建立",
+      "knowledge_boundary": "洞察圣誓岛民生困局但受旧秩序与誓约所限，不知道二周目与玩家本质",
+      "source": "大纲/卷详细设计/卷1-圣誓岛.md"
     }
   ]
 }

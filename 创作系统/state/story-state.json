@@ -1,5 +1,6 @@
 {
   "schema_version": 1,
+  "engine_version": "2.0.0",
   "project": {
     "id": "NOVEL-ZSZ-001",
     "working_title": "这个数值合理吗",
@@ -36,11 +37,7 @@
     "global_outline": "大纲/十卷结构.md",
     "volume_budget": "大纲/体量设计.md"
   },
-  "open_blocking_conflicts": [
-    "CNF-001",
-    "CNF-002",
-    "CNF-003"
-  ],
-  "updated_at": "2026-07-22",
-  "updated_by_decision": "DEC-20260722-001"
+  "open_blocking_conflicts": [],
+  "updated_at": "2026-12-19",
+  "updated_by_decision": "DEC-20261219-003"
 }

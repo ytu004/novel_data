@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "engine": {
+      "command": "python",
+      "args": ["${PLUGIN_ROOT}/scripts/novel_mcp.py"],
+      "tools": {
+        "novel_status": { "eager": true },
+        "novel_briefing": { "eager": true },
+        "novel_search": { "eager": true },
+        "novel_query_state": { "eager": true }
+      }
+    }
+  }
+}

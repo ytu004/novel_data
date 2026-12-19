@@ -1,0 +1,42 @@
+{
+  "webnovel-studio-guards": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python scripts/novel_hook.py session-start",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/novel_hook.py pre-tool",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/novel_hook.py post-tool",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python scripts/novel_hook.py pre-invocation",
+        "timeout": 5
+      }
+    ]
+  }
+}
