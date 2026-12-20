@@ -17,8 +17,8 @@
       "narrative_status": "core-setting",
       "life_status": "alive-planned",
       "location": "圣誓岛地下遗迹（开篇计划）",
-      "core_voice": "概率式乐观；日常中低密度玩家吐槽；关键悲剧处彻底收敛",
-      "knowledge_boundary": "知道一周目游戏剧情与机制，不知道远古历史、造物引擎完整意图、自身游戏之灵真相及重生改变后的全部新分支",
+      "core_voice": "概率式乐观；日常中低密度玩家吐槽；面对沉重悲剧与终局决战彻底收敛",
+      "knowledge_boundary": "处于游戏开服前，知道一周目游戏开服后剧情与机制（例如知晓开服后温港下城区是一片废墟禁地），但对开服前具体历史（如温港弃婴案）、远古历史、造物引擎完整意图与自身游戏之灵真相一无所知；开局面板仅明文可见【EX 级角色羁绊全收集】",
       "source": "角色/普雷尔.md"
     },
     {
@@ -33,48 +33,37 @@
       "life_status": "alive-planned",
       "location": "圣誓岛农奴村庄（初登场计划）",
       "core_voice": "直接、义气、敢担事；自然乡土口语但不脸谱堆砌“俺”",
-      "knowledge_boundary": "不识字，擅长识人；开篇不知道二周目、玩家、自身前世叛军结局与 EX 身份",
+      "knowledge_boundary": "仅有 4 级“杂物农奴”技能，不识字但擅长识人；开篇不知道二周目、玩家、自身前世叛军结局与 EX 身份",
       "source": "角色/蕾娜·星火.md"
     },
     {
       "id": "CHAR-ELN-001",
-      "name": "艾琳·寒铁",
+      "name": "艾琳·霜铁",
       "aliases": [
         "艾琳",
-        "寒铁家族继承人"
+        "第一位 SSR",
+        "霜铁女骑士"
       ],
       "narrative_status": "volume-1-planned",
       "life_status": "alive-planned",
-      "location": "圣誓岛北郊地下遗迹（第 1 章探索小队）",
-      "core_voice": "克制体面、重律法与家族荣誉、务实；正式角色档案待建立",
-      "knowledge_boundary": "第 1 章起知道普雷尔在遗迹中展现的压倒性力量，不自动知道玩家、二周目或游戏之灵真相",
-      "source": "大纲/卷1细纲.md"
-    },
-    {
-      "id": "CHAR-GRY-001",
-      "name": "灰鸦（暂代号）",
-      "aliases": [
-        "卷1第二个前世反派",
-        "炼金账房"
-      ],
-      "narrative_status": "volume-1-planned",
-      "life_status": "alive-planned",
-      "location": "温港教会医院地下账房（大事件 1 计划）",
-      "core_voice": "厌世毒舌、对数字极度敏感；正式角色档案待建立",
-      "knowledge_boundary": "熟悉温港税制、黑市账目与教会财政缺口，不知道二周目与玩家身份",
+      "location": "圣誓岛北郊地下古遗迹（第 1 章探索小队）",
+      "core_voice": "死板、傲娇、正直、重骑士礼仪与荣誉，嘴硬心软；正式角色档案待建立",
+      "knowledge_boundary": "第 1 章起知道普雷尔的压倒性力量，以“追踪看押恐怖分子蕾娜”为由跟队并向普雷尔学战技；不知道二周目、玩家、游戏之灵及露璐的湖中仙女真身",
       "source": "大纲/卷1细纲.md"
     },
     {
       "id": "CHAR-LUL-001",
-      "name": "露璐（暂定名）",
+      "name": "露璐",
       "aliases": [
-        "圆桌誓约代行者"
+        "湖中仙女",
+        "仙女教会旅行祭司",
+        "SSR·湖中仙女"
       ],
       "narrative_status": "volume-1-planned",
       "life_status": "alive-planned",
-      "location": "首都圣誓城（大事件 3 计划）",
-      "core_voice": "温柔而骨子里死守骑士五德底线；正式角色档案待建立",
-      "knowledge_boundary": "知晓湖中旧誓约与圆桌运行规则，不知道二周目与一周目自身兵解结局",
+      "location": "温港下城区破烂孤儿院（大事件 1 计划）",
+      "core_voice": "温和悲悯、表面是普通中层旅行祭司，内里背负旧秩序缔造者的沉重自省；正式角色档案待建立",
+      "knowledge_boundary": "知晓自己即湖中仙女、圣誓岛旧秩序由来及与骑士王的神选契约，前期刻意隐瞒真身；不知道二周目与玩家本质，温港白百合之夜起世界观崩塌",
       "source": "大纲/卷1细纲.md"
     },
     {
@@ -82,14 +71,117 @@
       "name": "圣誓骑士王",
       "aliases": [
         "骑士王",
+        "湖中仙女神选",
         "过时伟人"
       ],
       "narrative_status": "volume-1-planned",
       "life_status": "alive-planned",
-      "location": "首都圣誓城（大事件 3 计划）",
-      "core_voice": "沉稳威严、克己恪守五德、不轻视对手；正式角色档案待建立",
-      "knowledge_boundary": "洞察圣誓岛民生困局但受旧秩序与誓约所限，不知道二周目与玩家本质",
+      "location": "首都圣誓城（第四幕决战计划）",
+      "core_voice": "极其虔诚、庄严固执的极端理想主义者，至死信仰无威胁稳定田园乌托邦；正式角色档案待建立",
+      "knowledge_boundary": "本人为传奇巅峰（够不到半神），依托露璐神选契约拥有无限生命力与核弹级圣剑威能；不知道二周目、玩家及开服后未来",
       "source": "大纲/卷详细设计/卷1-圣誓岛.md"
+    },
+    {
+      "id": "CHAR-SHQ-001",
+      "name": "暗影女王",
+      "aliases": [
+        "暗影之王",
+        "亡国公主"
+      ],
+      "narrative_status": "volume-1-planned",
+      "life_status": "alive-planned",
+      "location": "爱尔兰暗影岛（第五幕计划）",
+      "core_voice": "高傲沧桑、对占据故土的大陆来客怀有千年死仇，务实认强者拳头；正式角色档案待建立",
+      "knowledge_boundary": "千年前圣誓岛原住民王国公主，暗影岛唯一保留正常心智的不死不灭存在，奴役历代挑战骑士典范；不了解现代市场与房价通胀机制",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "CHAR-WNN-001",
+      "name": "温奈儿·安培尔",
+      "aliases": [
+        "温妮",
+        "新女王",
+        "原初元首",
+        "天命形态驾驶员"
+      ],
+      "narrative_status": "volume-2-planned",
+      "life_status": "alive-planned",
+      "location": "七日大陆·曜日国（质子开篇计划）",
+      "core_voice": "公开场合高冷威严、重实绩与铁血决断；私下背负东亚式家族夙愿重压、偶有卷王崩溃反差萌；正式角色档案待建立",
+      "knowledge_boundary": "熟悉七国格局与朔日朝堂，深陷百世家族夙愿绑架；开篇不知道二周目、玩家刺客团前世结局与 EX 身份",
+      "source": "大纲/卷2细纲.md"
+    },
+    {
+      "id": "CHAR-CLD-001",
+      "name": "克劳德",
+      "aliases": [
+        "教廷圣子",
+        "隐藏圣女",
+        "SSR·教廷圣女"
+      ],
+      "narrative_status": "volume-2-planned",
+      "life_status": "alive-planned",
+      "location": "七日大陆·教廷圣城 / 朔日国（卷 2 第二幕计划）",
+      "core_voice": "被极端宗教规训养大的纯白圣女（拟人化 Claude 风格），极度礼貌克制温柔但满身神学安全护栏，遇越界吐槽或神父 BL 漫/情趣修女服当场红温冒烟；正式角色档案待建立",
+      "knowledge_boundary": "熟读全套教廷辩经典籍与创始人原典，女扮男装隐瞒女儿身；前期天真相信教廷初衷，不知道二周目、玩家本质及教廷高层黑幕全貌",
+      "source": "大纲/卷2细纲.md"
+    },
+    {
+      "id": "CHAR-GFD-001",
+      "name": "教廷大主教（干爹）",
+      "aliases": [
+        "朔日红衣大主教",
+        "干爹"
+      ],
+      "narrative_status": "volume-2-planned",
+      "life_status": "alive-planned",
+      "location": "七日大陆·朔日国都（卷 2 第一幕计划）",
+      "core_voice": "慈祥体面却老谋深算的教廷权臣；正式角色档案待建立",
+      "knowledge_boundary": "知晓朔日先王暴毙暗手与母族私通秘密，企图把温妮驯化为教廷傀儡王，不知道二周目与普雷尔真实实力",
+      "source": "大纲/卷2细纲.md"
+    },
+    {
+      "id": "CHAR-WTC-001",
+      "name": "预言女巫（卷 8 蔡文姬型）",
+      "aliases": [
+        "七日大陆巫女",
+        "启明武器驾驶员"
+      ],
+      "narrative_status": "cross-volume-planned",
+      "life_status": "alive-planned",
+      "location": "七日大陆边疆（卷 2 第三幕伏笔 → 赴瀚庭草原）",
+      "core_voice": "温和清醒、悲悯通透，凭预言主动抉择命运；详见 角色/启明.md",
+      "knowledge_boundary": "拥有预言与医术天赋，预见大猎巫与战乱扩大后主动奔赴草原结缘瀚庭部落，不知道二周目与玩家系统真相",
+      "source": "角色/启明.md"
+    },
+    {
+      "id": "CHAR-HRO-001",
+      "name": "平民女勇者（暂未定名）",
+      "aliases": [
+        "吃百家饭的女勇者",
+        "SSR·平民勇者",
+        "原历史主线勇者"
+      ],
+      "narrative_status": "volume-2-planned",
+      "life_status": "alive-planned",
+      "location": "七日大陆·六国边境（卷 2 第二幕末初登场计划）",
+      "core_voice": "朴素直接、心怀底层苍生，绝不信神学与贵族画饼，只认“谁让像我这样的人吃饱饭，我就觉得谁做得对”；正式角色档案待建立",
+      "knowledge_boundary": "吃六国百姓百家饭长大的全大陆最强天赋孤儿，原历史中主攻击败魔王温妮（内测玩家仅辅助）；不知道二周目与玩家身份，亲历大瘟疫卖赎罪券与大猎巫后毅然倒戈",
+      "source": "大纲/卷2细纲.md"
+    },
+    {
+      "id": "CHAR-MAD-001",
+      "name": "小财迷随身女仆（暂未定名）",
+      "aliases": [
+        "温妮发小女仆",
+        "反赵高谐星女仆"
+      ],
+      "narrative_status": "volume-2-planned",
+      "life_status": "alive-planned",
+      "location": "七日大陆·曜日国质子府（卷 2 第一幕起贴身随行）",
+      "core_voice": "一毛不拔、极度贪财又好权力排场，总因贪小便宜捡芝麻丢西瓜错失大机缘，嘴上天天骂温妮无良老板，实则对唯一发小极度护短；正式角色档案待建立",
+      "knowledge_boundary": "从小与温妮相依为命受尽欺负，不知道二周目与玩家本质；在第四幕生死关头放弃财富、权势与性命替温妮挡刀，彻底规避赵高背刺毒点",
+      "source": "大纲/卷2细纲.md"
     }
   ]
 }

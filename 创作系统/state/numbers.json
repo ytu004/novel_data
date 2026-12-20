@@ -8,7 +8,7 @@
     ],
     "planned_total_chapters_range": [
       900,
-      950
+      1050
     ],
     "default_chapter_target_characters": 4000,
     "world_level_cap": 90,
@@ -44,9 +44,10 @@
     {
       "volume": 2,
       "name": "七日大陆",
-      "words_wan": 38,
-      "chapters": 95,
-      "status": "planned"
+      "words_wan": 52,
+      "chapters": 130,
+      "status": "locked",
+      "decision_ref": "DEC-20261219-006"
     },
     {
       "volume": 3,
@@ -106,8 +107,8 @@
     }
   ],
   "baseline_total": {
-    "words_wan": 380,
-    "chapters": 947,
-    "source": "按 DEC-20261219-002 与 大纲/体量设计.md 十卷逐项精确求和（52+38+35*6+40*2=380 万字；130+95+87*6+100*2=947 章）"
+    "words_wan": 394,
+    "chapters": 982,
+    "source": "按 DEC-20261219-002、DEC-20261219-006 与 大纲/体量设计.md 十卷逐项精确求和（52*2+35*6+40*2=394 万字；130*2+87*6+100*2=982 章）"
   }
 }

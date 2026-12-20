@@ -6,7 +6,7 @@
       "type": "identity-mystery",
       "summary": "普雷尔自认穿越玩家，真实身份是玩家集体意识升华出的游戏之灵切片。",
       "status": "planned-not-planted",
-      "plant_window": "卷 1",
+      "plant_window": "卷 2 后（随玩家群体互动或引擎线自然埋设）",
       "payoff_window": "待设计",
       "visibility": "reader-mystery",
       "source": "角色/普雷尔.md:1596"
@@ -14,7 +14,7 @@
     {
       "id": "HOOK-002",
       "type": "world-mystery",
-      "summary": "造物引擎连接现实、招募玩家的完整意图与自我意识程度。",
+      "summary": "造物引擎连接现实、招募玩家的完整意图与自我意识程度（含卷 2 玩家正式开服降临引线）。",
       "status": "planned-not-planted",
       "plant_window": "卷 1—2",
       "payoff_window": "最终卷前",
@@ -33,13 +33,33 @@
     },
     {
       "id": "HOOK-004",
-      "type": "volume-1-character",
-      "summary": "卷 1 第二个前世可惜反派（暂代号“灰鸦”，教会除名炼金账房）的截胡收编与救赎线，对应 ACH-V01-07。",
+      "type": "volume-1-mystery",
+      "summary": "温港下城区在游戏开服后本不存在、只余废墟禁地——一周目因怨魔无人察觉长成完全体吞噬全城，遭骑士王一剑核弹级圣剑连魔带城净化，同时提前建立世界单体顶级战力天花板悬念。",
       "status": "planned-not-planted",
-      "plant_window": "卷 1 第 24—30 章",
-      "payoff_window": "卷 1 第 70—88 章",
-      "visibility": "internal-plan",
+      "plant_window": "卷 1 第 19—20 章",
+      "payoff_window": "卷 1 第 93—107 章",
+      "visibility": "reader-mystery",
       "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "HOOK-005",
+      "type": "volume-1-character",
+      "summary": "旅行祭司露璐实为湖中仙女本人与骑士王神力源泉；温港白百合之夜起世界观崩塌，经测谎仪擦边与忠诚篇亮信物，终战主动兵解自爆碎神格剥离骑士王不死身。",
+      "status": "planned-not-planted",
+      "plant_window": "卷 1 第 13—36 章",
+      "payoff_window": "卷 1 第 93—107 章",
+      "visibility": "reader-mystery",
+      "source": "大纲/卷1细纲.md"
+    },
+    {
+      "id": "HOOK-006",
+      "type": "cross-volume-character",
+      "summary": "七日大陆预言女巫（卷 8 蔡文姬型女巫 / 启明武器 EX 机师）于大瘟疫、猎巫风暴与草原“上帝之鞭”入侵交汇之际，预知劫难主动西逃奔赴瀚庭草原结缘部落。",
+      "status": "planned-not-planted",
+      "plant_window": "卷 2 第 79—86 章",
+      "payoff_window": "卷 8 瀚庭秘境",
+      "visibility": "long-horizon-promise",
+      "source": "大纲/卷2细纲.md"
     }
   ]
 }
