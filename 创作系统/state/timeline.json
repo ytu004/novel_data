@@ -1,17 +1,114 @@
 {
   "schema_version": 1,
-  "chronology_status": "volume-order-locked-internal-dates-open",
+  "chronology_status": "volumes-1-to-3-macro-epochs-locked-v4-to-v10-open",
   "volumes": [
-    { "volume": 1, "name": "圣誓岛", "precedes": 2 },
-    { "volume": 2, "name": "七日大陆", "precedes": 3 },
-    { "volume": 3, "name": "漠土", "precedes": 4 },
-    { "volume": 4, "name": "奥罗拉", "precedes": 5 },
-    { "volume": 5, "name": "万相", "precedes": 6 },
-    { "volume": 6, "name": "岚海", "precedes": 7 },
-    { "volume": 7, "name": "震旦上", "precedes": 8 },
-    { "volume": 8, "name": "瀚庭秘境", "precedes": 9 },
-    { "volume": 9, "name": "震旦下", "precedes": 10 },
-    { "volume": 10, "name": "最终卷", "precedes": null }
+    {
+      "volume": 1,
+      "name": "圣誓岛",
+      "precedes": 2
+    },
+    {
+      "volume": 2,
+      "name": "七日大陆",
+      "precedes": 3
+    },
+    {
+      "volume": 3,
+      "name": "漠土",
+      "precedes": 4
+    },
+    {
+      "volume": 4,
+      "name": "奥罗拉",
+      "precedes": 5
+    },
+    {
+      "volume": 5,
+      "name": "万相",
+      "precedes": 6
+    },
+    {
+      "volume": 6,
+      "name": "岚海",
+      "precedes": 7
+    },
+    {
+      "volume": 7,
+      "name": "震旦上",
+      "precedes": 8
+    },
+    {
+      "volume": 8,
+      "name": "瀚庭秘境",
+      "precedes": 9
+    },
+    {
+      "volume": 9,
+      "name": "震旦下",
+      "precedes": 10
+    },
+    {
+      "volume": 10,
+      "name": "最终卷",
+      "precedes": null
+    }
   ],
-  "events": []
+  "events": [
+    {
+      "epoch": "Y-2 ~ Y0（开服前约 1.5—2 年）",
+      "id": "EVT-V01-EPOCH",
+      "source": "大纲/卷1细纲.md",
+      "status": "locked-planned",
+      "summary": "卷 1《圣誓岛》全卷纪年：游戏世界内全程无玩家，第 1—3 章穿插现实世界官方暗黑 PV 宣传片预热；完成温港经济账破案、服务业与工场手工业革命、魔导预研、五德网状解构、骑士王终战、基建人力荒与暗影总攻反推（亡灵半年铺满蒸汽铁路）；卷末 Y0 启动首轮技术封测倒计时。",
+      "volume": 1
+    },
+    {
+      "epoch": "Y0 → Y+1（技术封测年，卷 2 第一幕）",
+      "id": "EVT-V02-TEST0",
+      "source": "大纲/卷2细纲.md",
+      "status": "locked-planned",
+      "summary": "极少数技术封测极客在圣誓岛上线测试并引爆论坛吐槽官网暗黑 PV 货不对板；同期普雷尔赴七日大陆护送温妮归朔、助其闯过皇子内卷并扣下“秽乱宫廷”完成集权。",
+      "volume": 2
+    },
+    {
+      "epoch": "Y+1 → Y+2（一测年，卷 2 第二幕）",
+      "id": "EVT-V02-TEST1",
+      "source": "大纲/卷2细纲.md",
+      "status": "locked-planned",
+      "summary": "一测天召勇士凭【NPC 锚点反向抽卡】空降核心诸子百家 SSR 门前引发跳槽喜剧；普雷尔以 1 级人族呼吸回蓝永动机碾碎硬核数值党耗蓝机制杀；朔日完成神圣祛魅、1500 字书同文、并购烛/慧并实锤一天昼夜变短。",
+      "volume": 2
+    },
+    {
+      "epoch": "Y+2 → Y+3（二测年，卷 2 第三幕）",
+      "id": "EVT-V02-TEST2",
+      "source": "大纲/卷2细纲.md",
+      "status": "locked-planned",
+      "summary": "熵增黑死大瘟疫爆发；二测天召勇士涌入囚龙关联军却因教廷超级猎巫连烧女号玩家反水；救出克劳德完成安全屋破戒；瀚庭草原因极北末日恐慌一路正面打穿教廷与六国直抵朔日国门，圣誓岛艾琳率远征小队实地跨海支援，薇拉现身火刑架救克莱拉并点破极北寒风异动。",
+      "volume": 2
+    },
+    {
+      "epoch": "Y+3 → Y+4（三测年，卷 2 第四幕）",
+      "id": "EVT-V02-TEST3",
+      "source": "大纲/卷2细纲.md",
+      "status": "locked-planned",
+      "summary": "温妮奇袭破慧日王都；三测玩家联合景日刺客局中佩妮替温妮挡刀封神并刺痛普雷尔执念；麦雅当众调转圣剑倒戈；温妮斩断家族夙愿将【百世余烈】逆转为【改天换地】，【天命机甲】完全体黄金军阵横扫六合。",
+      "volume": 2
+    },
+    {
+      "epoch": "Y+4（全球公测开服，卷 2 第五幕）",
+      "id": "EVT-V02-LAUNCH",
+      "source": "大纲/卷2细纲.md",
+      "status": "locked-planned",
+      "summary": "温妮废血统世袭就任公司化精英大统领【原初元首】、铸就负熵民族并颁布《天召勇士协定》；克劳德摘冠公诸女儿身携诸子宣告【文艺复兴·上帝已死】；游戏全球多出生点同步公测开服震撼百万萌新；普雷尔沿商路南下约半年赴卷 3《漠土》。",
+      "volume": 2
+    },
+    {
+      "epoch": "Y+4.5 ~ Y+5（全球公测半年后，卷 3 全卷）",
+      "id": "EVT-V03-EPOCH",
+      "source": "大纲/卷3细纲.md",
+      "status": "locked-planned",
+      "summary": "普雷尔抵达真实熵增天灾频发的漠土（公测主力 20—35 级、内测老团 40—50 级，本土认知为天召勇士）；与莱拉借真实自然天灾+普雷尔披【千夜魔神】全息外壳飙戏将 PVP 打成 PVE；闯过炸坝围城大反扑、双神碎壳掉马与不会飞超级大跳物理天花板；百万天召勇士掉回个位数挡刀助阿拉姆射出三箭、真言机甲灌认知病毒将双神降格为共和国两党器灵；卷末七日特使与圣誓商船实地抵港，天文台首次将三卷自然灾异与短昼串向极北末日，启程卷 4《奥罗拉》。",
+      "volume": 3
+    }
+  ]
 }
